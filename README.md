@@ -1,71 +1,57 @@
 <img src="GitHub%20Banner.png" alt="Banner: BIM automation, cloud data and digital twins" />
 
-### Hi there, welcome to my GitHub 👋
+### Hi, I'm Britt 👋
+**VDC / BIM Automation · Python · Revit · Navisworks · ISO 19650**
 
-I bridge the gap between code and the physical world. I build database-driven automation for BIM, connect Revit models to the cloud, and design the data pipelines that future **Digital Twins** will run on. 🧑‍💻
+Moving from network operations into construction VDC: coordinating people and models, and building tools that make coordination faster.
 
-📍 Austin, Texas · 🏗️ BIM automation · ☁️ Cloud data environments · 🌐 Future Digital Twin Architect
-
----
-
-### 🚀 Featured Project
-
-#### [BIM Automation Library](https://github.com/bvoltz/BIM-Automation-Library)
-A lightweight **Common Data Environment (CDE)** for Autodesk Revit models, guided by **ISO 19650** principles.
-
-- ⬆️ Python uploads native `.rvt` models to cloud storage and records metadata in PostgreSQL
-- 🔐 **Per-user Row-Level Security** on both data and files: users only see their own models
-- ✅ Automated tests prove that other users and anonymous requests are blocked
-- 🗺️ Roadmap: pyRevit "Publish to CDE" button, ISO 19650 naming and revision codes, audit trail, dashboards
-
-`Python` · `Supabase` · `PostgreSQL` · `pyRevit` · `Revit API`
+📍 Austin, Texas
 
 ---
 
-### 🛠️ Technologies I Work With
-
-**BIM & AEC**
-<p>
-<img alt="Autodesk Revit" src="https://img.shields.io/badge/Autodesk%20Revit-%23186BFF?style=for-the-badge&logo=autodeskrevit&labelColor=black&color=red" />
-<img alt="pyRevit" src="https://img.shields.io/badge/pyRevit-Revit%20API-blue?style=for-the-badge&labelColor=black" />
-</p>
-
-**Code & Data**
-<p>
-<img alt="Python" src="https://img.shields.io/badge/Python-%233776AB?style=for-the-badge&logo=python&labelColor=black&color=blue" />
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-%234169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=black" />
-<img alt="Supabase" src="https://img.shields.io/badge/Supabase-%233FCF8E?style=for-the-badge&logo=supabase&labelColor=black" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&labelColor=black&color=yellow" />
-</p>
-
-**Tools & Workflow**
-<p>
-<img alt="Git" src="https://img.shields.io/badge/Git-%23F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=black" />
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23181717?style=for-the-badge&logo=github&logoColor=white&labelColor=black" />
-<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-%23007ACC?style=for-the-badge&logoColor=white&labelColor=black" />
-<img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-%237C3AED?style=for-the-badge&logo=obsidian&labelColor=black" />
-</p>
+### 👷 About Me
+- **Network operations at Charter** (now contracted through Capgemini): I manage outage bridges with engineers, outside vendors and senior management under strict SLAs.
+- **Before that:** coordinated single-family renovation projects: contractors, schedules and budgets.
+- **ISO 19650 Certified Information Manager, Level 3** (Plannerly, Oct 2026).
+- **Goal:** help VDC teams catch problems in the model before we break ground, and automate the repetitive parts of coordination.
 
 ---
 
-### 📚 Currently Learning
-
-- ☁️ **AWS** (certification study → [AWS-Examples](https://github.com/bvoltz/AWS-Examples))
-- 🐍 **Python automation** best practices and PEP 8 (→ [python-automation-mastery](https://github.com/bvoltz/python-automation-mastery))
-- 🏛️ **ISO 19650** information management and **IFC** (open BIM)
-- 🌐 Toward Digital Twins: USD / NVIDIA Omniverse, Unreal Engine and IoT sensor data
+### 🔄 Currently Working On
+- **Navisworks coordination practice** (Autodesk Snowdon Towers sample): federated the structural, HVAC, plumbing and electrical models into an NWF. Next: search sets per trade, hard and clearance clash tests, grouping and reports. *(In progress)*
+- **Up next:** a pyRevit toolbar button: one click in Revit sends model metadata to my Supabase (PostgreSQL) database.
+- **Then:** a Python clash report tracker that reads Navisworks XML clash exports and tracks open vs resolved issues by trade.
 
 ---
 
-### 🤝 Let's Connect
+### 📁 Projects
+**[Cloud-Connected CDE & BIM Automation Pipeline](https://github.com/bvoltz/BIM-Automation-Library)** · Python · Supabase · PostgreSQL
+- ISO 19650-style Common Data Environment for Revit (`.rvt`) models: uploads files to cloud storage and logs metadata to PostgreSQL
+- Row-Level Security so each user sees only their own records and files; private storage with expiring download links
+- Automated tests prove access control: other users and anonymous requests are blocked
+- **Next phase:** a pyRevit "Publish to CDE" button inside Revit ([roadmap](https://github.com/bvoltz/BIM-Automation-Library/issues/2))
 
-I'm open to collaborations and opportunities in BIM automation, AEC technology and digital twins. If my work interests you, or you just want to connect, feel free to reach out.
+---
 
-<p>
-<a href="https://www.linkedin.com/in/bv088">
-  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=black" />
-</a>
-<a href="https://www.youtube.com/channel/UC1R_kgaBLwDG6n10S27ksqw">
-  <img alt="YouTube" src="https://img.shields.io/badge/YouTube-%23FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=black" />
-</a>
-</p>
+### 🌐 Where I'm Headed
+- **Digital twins:** connecting coordinated BIM models to live building data, so a model keeps working long after handover.
+- **My networking background fits here:** IoT sensors are network devices. Uptime, data flow and troubleshooting are what I already do every day, and they're what smart buildings and smart communities depend on.
+- **Giving back:** building and sharing open, practical tools and write-ups for the AEC and VDC community.
+
+---
+
+### 🛠️ Skills
+- **BIM & VDC:** Revit, Navisworks Manage (practicing: model federation; now working on search sets and clash detection), pyRevit, ISO 19650, CDE workflows · *learning:* Dynamo, ReCap
+- **Programming & data:** Python, SQL, PostgreSQL, Supabase, REST APIs, Git/GitHub, C++
+- **Coordination tools:** JIRA, Confluence, BMC Remedy, Salesforce, Quickbase
+
+---
+
+### 🏅 Certification
+- **ISO 19650 Certified Information Manager – Level 3 Expert** · Plannerly · Oct 2026
+
+---
+
+### 📫 Contact
+- **Email:** [bvlearninglabs@gmail.com](mailto:bvlearninglabs@gmail.com)
+- **LinkedIn:** [linkedin.com/in/bv088](https://www.linkedin.com/in/bv088)
