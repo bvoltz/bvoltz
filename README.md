@@ -18,13 +18,18 @@ Moving from network operations into construction VDC: coordinating people and mo
 ---
 
 ### 🔄 Currently Working On
-- **Navisworks coordination practice** (Autodesk Snowdon Towers sample): federated the structural, HVAC, plumbing and electrical models into an NWF. Next: search sets per trade, hard and clearance clash tests, grouping and reports. *(In progress)*
+- **Navisworks coordination practice** (Autodesk Snowdon Towers sample): structure vs. mechanical is done and [written up](https://github.com/bvoltz/navisworks-clash-detection-practice). Next: fix a clash in Revit and confirm it **Resolved**, then plumbing tests and an electrical clearance test. *(In progress)*
 - **Up next:** a pyRevit toolbar button: one click in Revit sends model metadata to my Supabase (PostgreSQL) database.
 - **Then:** a Python clash report tracker that reads Navisworks XML clash exports and tracks open vs resolved issues by trade.
 
 ---
 
 ### 📁 Projects
+**[Navisworks Clash Detection Walkthrough](https://github.com/bvoltz/navisworks-clash-detection-practice)** · Navisworks Manage · Revit · *practice project*
+- Structure vs. mechanical on Autodesk's Snowdon Towers sample: hard clash tests at 0" and 1" tolerance (**23 → 1 clashes**)
+- Separated real conflicts from modeling noise, then grouped **23 clashes into 6 issues**, each with a status, owner and next step
+- Grouped HTML clash report and XML export, with screenshots and a step-by-step write-up
+
 **[Cloud-Connected CDE & BIM Automation Pipeline](https://github.com/bvoltz/BIM-Automation-Library)** · Python · Supabase · PostgreSQL
 - ISO 19650-style Common Data Environment for Revit (`.rvt`) models: uploads files to cloud storage and logs metadata to PostgreSQL
 - Row-Level Security so each user sees only their own records and files; private storage with expiring download links
@@ -41,7 +46,7 @@ Moving from network operations into construction VDC: coordinating people and mo
 ---
 
 ### 🛠️ Skills
-- **BIM & VDC:** Revit, Navisworks Manage (practicing: model federation; now working on search sets and clash detection), pyRevit, ISO 19650, CDE workflows · *learning:* Dynamo, ReCap
+- **BIM & VDC:** Revit, Navisworks Manage (practicing: federation, sets, clash detection, grouping, reports), pyRevit, ISO 19650, CDE workflows · *learning:* Dynamo, ReCap
 - **Programming & data:** Python, SQL, PostgreSQL, Supabase, REST APIs, Git/GitHub, C++
 - **Coordination tools:** JIRA, Confluence, BMC Remedy, Salesforce, Quickbase
 
